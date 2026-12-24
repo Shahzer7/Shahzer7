@@ -15,9 +15,11 @@ I built Clipbar so I could copy several things in a row and paste them in any or
 ## iPhone projects
 
 <p align="center">
-  <a href="https://shahzer7.github.io/portfolio/assets/steady.webp"><img src="https://shahzer7.github.io/portfolio/assets/steady.webp" width="36%" alt="Steady.OCD — self-help resources, flashcards and practice"></a>
+  <a href="https://shahzer7.github.io/portfolio/assets/steady.webp"><img src="https://shahzer7.github.io/portfolio/assets/steady.webp" width="29%" alt="Steady.OCD — self-help resources, flashcards and practice"></a>
   &nbsp;&nbsp;
-  <a href="https://shahzer7.github.io/portfolio/assets/tripoo.webp"><img src="https://shahzer7.github.io/portfolio/assets/tripoo.webp" width="36%" alt="Tripoo — destination ideas and itinerary planning"></a>
+  <a href="https://raw.githubusercontent.com/Shahzer7/Shahzer7/main/assets/tripoo.jpg"><img src="https://raw.githubusercontent.com/Shahzer7/Shahzer7/main/assets/tripoo.jpg" width="29%" alt="Tripoo — choose a destination and build an itinerary"></a>
+  &nbsp;&nbsp;
+  <a href="https://raw.githubusercontent.com/Shahzer7/Shahzer7/main/assets/currency-rate.jpg"><img src="https://raw.githubusercontent.com/Shahzer7/Shahzer7/main/assets/currency-rate.jpg" width="29%" alt="Currency Rate — convert US dollars to euros"></a>
 </p>
 
 | Project | What it does |
