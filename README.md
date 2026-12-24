@@ -1,30 +1,25 @@
-# 👋 Hi, I’m Hasan Nawaz Shahzer
+# Hasan Nawaz Shahzer
 
-I build native apps for **iPhone and Mac** and web tools for students. I like making everyday tasks take fewer steps, whether that’s pasting an equation or checking which colleges offer financial aid.
+I build iPhone and Mac apps in Swift. I also work on [Shavora](https://shahzer7.github.io/navora/), a college search tool for international students comparing US schools, deadlines, and financial aid.
 
-[**View my portfolio ↗**](https://shahzer7.github.io/portfolio/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/Shahzer7?tab=repositories)
+[Portfolio](https://shahzer7.github.io/portfolio/) · [Shavora source](https://github.com/Shahzer7/navora)
 
-## Featured project
+## Clipbar for Mac
 
-<a href="https://github.com/Shahzer7/Clipbar"><img align="right" width="92" alt="Clipbar" src="https://raw.githubusercontent.com/Shahzer7/Clipbar/main/App/Clipbar-Icon.png"></a>
+<a href="https://github.com/Shahzer7/Clipbar"><img align="right" width="76" alt="Clipbar" src="https://raw.githubusercontent.com/Shahzer7/Clipbar/main/App/Clipbar-Icon.png"></a>
 
-### [Clipbar](https://github.com/Shahzer7/Clipbar) · macOS
+I built Clipbar so I could copy several things in a row and paste them in any order. Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to search your history and pick a clip. Everything stays on your Mac.
 
-Ever copy something and immediately wish you had the previous item back? Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to search your clipboard history and paste what you need. Clipbar keeps your history on your Mac.
+[Download Clipbar](https://github.com/Shahzer7/Clipbar/releases/latest) · [Source code](https://github.com/Shahzer7/Clipbar)
 
-[**Download for Mac ↓**](https://github.com/Shahzer7/Clipbar/releases/latest) &nbsp; · &nbsp; [Explore the Swift source](https://github.com/Shahzer7/Clipbar/tree/main/Sources/Clipbar)
+## iPhone projects
 
-## More things I’ve built
+| Project | What it does |
+| --- | --- |
+| [Steady.OCD](https://shahzer7.github.io/portfolio/#steady) | Brings together flashcards, self-checks, and practice exercises for people living with OCD. |
+| [Tripoo](https://shahzer7.github.io/portfolio/#tripoo) | Organizes saved destinations into day-by-day travel plans. |
+| [Currency Rate](https://shahzer7.github.io/currency-rate-convert-all/) | Compares currencies and keeps saved rates available offline. |
+| [CoupleCall](https://shahzer7.github.io/portfolio/#couplecall) | Calls and chat for couples. *In development.* |
+| [Roomie](https://shahzer7.github.io/portfolio/#roomie) | Helps people find roommates with similar budgets and living habits. *Prototype.* |
 
-🎓 **[Shavora](https://shahzer7.github.io/navora/)** · Web  
-Compare US colleges, check application deadlines, and find funding for international students. [Source code](https://github.com/Shahzer7/navora)
-
-✈️ **[Tripoo](https://shahzer7.github.io/tripoo-support/)** · iPhone  
-Plan a trip, save destinations, and set travel reminders without creating an account.
-
-💱 **[Currency Rate: Convert All](https://shahzer7.github.io/currency-rate-convert-all/)** · iPhone  
-Compare multiple currencies, set target-rate alerts, and use saved rates offline.
-
----
-
-**My toolkit** &nbsp; `Swift` · `SwiftUI` · `AppKit` · `JavaScript` · `Firebase`
+**Tools I use** · Swift, SwiftUI, AppKit, JavaScript, Firebase
