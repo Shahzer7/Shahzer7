@@ -1,21 +1,30 @@
-# Hasan Nawaz Shahzer
+# 👋 Hi, I’m Hasan Nawaz Shahzer
 
-iOS developer building native iPhone apps and useful tools for the web.
+I build native apps for **iPhone and Mac** and web tools for students. I like making everyday tasks take fewer steps, whether that’s pasting an equation or checking which colleges offer financial aid.
 
-I work with Swift, JavaScript, and Firebase. My current projects include mobile utilities and Navora, a college research and application planning website.
+[**View my portfolio ↗**](https://shahzer7.github.io/portfolio/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/Shahzer7?tab=repositories)
 
-## Selected work
+## Featured project
 
-| Project | What it does |
-| --- | --- |
-| [Navora](https://shahzer7.github.io/navora/) | Explore US universities and liberal arts colleges, review admissions sources, and plan applications. [Source code](https://github.com/Shahzer7/navora) |
-| [Currency Rate: Convert All](https://shahzer7.github.io/currency-rate-convert-all/) | Currency conversion for iPhone. The public repository contains product information and support pages. |
-| [Tripoo Travel Planner](https://shahzer7.github.io/tripoo-support/) | Travel planning for iPhone. Visit the public support, privacy, and terms pages. |
+<a href="https://github.com/Shahzer7/Clipbar"><img align="right" width="92" alt="Clipbar" src="https://raw.githubusercontent.com/Shahzer7/Clipbar/main/App/Clipbar-Icon.png"></a>
 
-## Current focus
+### [Clipbar](https://github.com/Shahzer7/Clipbar) · macOS
 
-- Native iOS interfaces and everyday utilities
-- Clear, accessible web experiences
-- Reliable data and thoughtful application workflows
+Ever copy something and immediately wish you had the previous item back? Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to search your clipboard history and paste what you need. Clipbar keeps your history on your Mac.
 
-Public projects and support pages are linked above. Application source code is available only where a public repository is linked.
+[**Download for Mac ↓**](https://github.com/Shahzer7/Clipbar/releases/latest) &nbsp; · &nbsp; [Explore the Swift source](https://github.com/Shahzer7/Clipbar/tree/main/Sources/Clipbar)
+
+## More things I’ve built
+
+🎓 **[Shavora](https://shahzer7.github.io/navora/)** · Web  
+Compare US colleges, check application deadlines, and find funding for international students. [Source code](https://github.com/Shahzer7/navora)
+
+✈️ **[Tripoo](https://shahzer7.github.io/tripoo-support/)** · iPhone  
+Plan a trip, save destinations, and set travel reminders without creating an account.
+
+💱 **[Currency Rate: Convert All](https://shahzer7.github.io/currency-rate-convert-all/)** · iPhone  
+Compare multiple currencies, set target-rate alerts, and use saved rates offline.
+
+---
+
+**My toolkit** &nbsp; `Swift` · `SwiftUI` · `AppKit` · `JavaScript` · `Firebase`
