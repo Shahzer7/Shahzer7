@@ -14,6 +14,8 @@ I built Clipbar so I could copy several things in a row and paste them in any or
 
 ## iPhone projects
 
+[Steady.OCD preview](https://shahzer7.github.io/portfolio/assets/steady.webp) · [Tripoo App Store screenshot](https://shahzer7.github.io/portfolio/assets/tripoo.webp)
+
 | Project | What it does |
 | --- | --- |
 | [Steady.OCD](https://shahzer7.github.io/portfolio/#steady) | Brings together flashcards, self-checks, and practice exercises for people living with OCD. |
