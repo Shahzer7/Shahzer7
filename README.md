@@ -14,7 +14,11 @@ I built Clipbar so I could copy several things in a row and paste them in any or
 
 ## iPhone projects
 
-[Steady.OCD preview](https://shahzer7.github.io/portfolio/assets/steady.webp) · [Tripoo App Store screenshot](https://shahzer7.github.io/portfolio/assets/tripoo.webp)
+<p align="center">
+  <a href="https://shahzer7.github.io/portfolio/assets/steady.webp"><img src="https://shahzer7.github.io/portfolio/assets/steady.webp" width="36%" alt="Steady.OCD — self-help resources, flashcards and practice"></a>
+  &nbsp;&nbsp;
+  <a href="https://shahzer7.github.io/portfolio/assets/tripoo.webp"><img src="https://shahzer7.github.io/portfolio/assets/tripoo.webp" width="36%" alt="Tripoo — destination ideas and itinerary planning"></a>
+</p>
 
 | Project | What it does |
 | --- | --- |
