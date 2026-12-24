@@ -1,16 +1,22 @@
 # Hasan Nawaz Shahzer
 
-I build iPhone and Mac apps in Swift. I also work on [Shavora](https://shahzer7.github.io/navora/), a college search tool for international students comparing US schools, deadlines, and financial aid.
+Independent developer building iPhone and Mac apps with Swift and SwiftUI. My projects include clipboard history for macOS, travel planning for iPhone, and college research tools for international students.
 
-[Portfolio](https://shahzer7.github.io/portfolio/) · [Shavora source](https://github.com/Shahzer7/navora)
+[Portfolio](https://shahzer7.github.io/portfolio/) · [Clipbar source](https://github.com/Shahzer7/Clipbar) · [College research tool](https://shahzer7.github.io/navora/)
 
 ## Clipbar for Mac
 
 <a href="https://github.com/Shahzer7/Clipbar"><img align="right" width="76" alt="Clipbar" src="https://raw.githubusercontent.com/Shahzer7/Clipbar/main/App/Clipbar-Icon.png"></a>
 
-I built Clipbar so I could copy several things in a row and paste them in any order. Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to search your history and pick a clip. Everything stays on your Mac.
+Clipbar saves clipboard history so you can copy several things in a row and paste them in any order. Press <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd> to search your history and pick a clip. Everything stays on your Mac.
 
 [Download Clipbar](https://github.com/Shahzer7/Clipbar/releases/latest) · [Source code](https://github.com/Shahzer7/Clipbar)
+
+## Shavora for the web
+
+Compare 200 US universities and 200 liberal arts colleges, check application deadlines, and find funding information for international students. The directory links to official admissions sources.
+
+[Explore Shavora](https://shahzer7.github.io/navora/) · [Source code](https://github.com/Shahzer7/navora)
 
 ## iPhone projects
 
@@ -79,7 +85,12 @@ Open a gallery and scroll sideways. Select any screenshot for the full-size imag
 | [Steady.OCD](https://shahzer7.github.io/portfolio/#steady) | Brings together flashcards, self-checks, and practice exercises for people living with OCD. |
 | [Tripoo](https://shahzer7.github.io/portfolio/#tripoo) | Organizes saved destinations into day-by-day travel plans. |
 | [Currency Rate](https://shahzer7.github.io/currency-rate-convert-all/) | Compares currencies and keeps saved rates available offline. |
-| [CoupleCall](https://shahzer7.github.io/portfolio/#couplecall) | Calls and chat for couples. *In development.* |
-| [Roomie](https://shahzer7.github.io/portfolio/#roomie) | Helps people find roommates with similar budgets and living habits. *Prototype.* |
+
+The iPhone links lead to project previews and product information. Public source code is linked separately above.
+
+## In development
+
+- [CoupleCall](https://shahzer7.github.io/portfolio/#couplecall) — calls and chat for couples.
+- [Roomie](https://shahzer7.github.io/portfolio/#roomie) — a prototype for finding roommates with similar budgets and living habits.
 
 **Tools I use** · Swift, SwiftUI, AppKit, JavaScript, Firebase
