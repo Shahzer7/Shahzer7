@@ -1,8 +1,18 @@
 # Hasan Nawaz Shahzer
 
-Independent developer building iPhone and Mac apps with Swift and SwiftUI. My projects include clipboard history for macOS, travel planning for iPhone, and college research tools for international students.
+Independent developer building iPhone and Mac apps with Swift and SwiftUI. My projects include a Mac word processor, clipboard history for macOS, travel planning for iPhone, and college research tools for international students.
 
 [Portfolio](https://shahzer7.github.io/portfolio/) · [Clipbar source](https://github.com/Shahzer7/Clipbar) · [College research tool](https://shahzer7.github.io/navora/)
+
+## Quilldrop for Mac
+
+<a href="https://github.com/Shahzer7/Quilldrop"><img align="right" width="76" alt="Quilldrop" src="https://raw.githubusercontent.com/Shahzer7/Quilldrop/main/docs/icon.png"></a>
+
+I built Quilldrop for everyday writing and printing on the Mac. Open a Word document as a copy, edit it locally and preview the pages before you print. Choose from 13 paper sizes, including A4 and US Legal, or share a PDF.
+
+[Download Quilldrop](https://github.com/Shahzer7/Quilldrop/releases/latest) · [Source code](https://github.com/Shahzer7/Quilldrop) · [Project page](https://shahzer7.github.io/portfolio/#project=quilldrop)
+
+<p align="center"><a href="https://github.com/Shahzer7/Quilldrop"><img src="https://raw.githubusercontent.com/Shahzer7/Quilldrop/main/docs/editor.png" width="680" alt="Quilldrop for Mac editing A morning on the coast, with A4 selected in the toolbar"></a></p>
 
 ## Clipbar for Mac
 
