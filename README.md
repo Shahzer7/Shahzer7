@@ -10,7 +10,7 @@ Independent developer building iPhone and Mac apps with Swift and SwiftUI. My pr
 
 I built Quilldrop for everyday writing and printing on the Mac. Open a Word document as a copy, edit it locally and preview the pages before you print. Choose from 13 paper sizes, including A4 and US Legal, or share a PDF.
 
-[Download Quilldrop](https://github.com/Shahzer7/Quilldrop/releases/latest) · [Source code](https://github.com/Shahzer7/Quilldrop) · [Project page](https://shahzer7.github.io/portfolio/#project=quilldrop)
+[Download Quilldrop (.dmg)](https://github.com/Shahzer7/Quilldrop/releases/latest/download/Quilldrop.dmg) · [Install guide](https://github.com/Shahzer7/Quilldrop#install) · [Source code](https://github.com/Shahzer7/Quilldrop) · [Project page](https://shahzer7.github.io/portfolio/#project=quilldrop)
 
 <p align="center"><a href="https://github.com/Shahzer7/Quilldrop"><img src="https://raw.githubusercontent.com/Shahzer7/Quilldrop/main/docs/editor.png" width="680" alt="Quilldrop for Mac editing A morning on the coast, with A4 selected in the toolbar"></a></p>
 
